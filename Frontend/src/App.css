@@ -1,0 +1,327 @@
+#root {
+  max-width: 2000px;
+  text-align: center;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body {
+  background-color: #151636!important;
+}
+
+button{ 
+  background-color: #0dc53b;
+  color: white;
+  border: none;
+  padding: 0.5em 1em;
+  border-radius: 0.25em;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.ebookText_wrapper p {
+    color: black;
+}
+
+.navbar{
+  background: #242546 !important;
+    padding: 10px;
+    box-shadow : 0 .15rem 1.75rem 0 #0e0f2e;
+}
+
+.navbar a{
+  color: #ffff;
+}
+
+/* LoginPopup.css */
+
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #f8f4f4;
+}
+.close-button:hover {
+  color: #bb1a1a;
+  box-shadow: #b93232 0px 0px 5px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.login-form button {
+  padding: 10px;
+  background: #6946e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.error-text {
+  color: red;
+  margin-top: 10px;
+}
+
+/* gender button */
+.gender-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 2px solid #705858;
+  background-color: #cfcfc6;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.gender-btn.active {
+  background-color: #1eb656; 
+  color: white;
+  border-color: #16a34a; 
+}
+
+.input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Admin navbar dasboard */
+/* Dashboard.css */
+
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #1d0835; /* gray-100 */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.admin-navbar {
+  background-color: #1f2937; /* gray-800 */
+  color: rgb(255, 255, 255);
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.admin-navbar .navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-navbar h1 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.admin-navbar ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.admin-navbar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.admin-navbar a:hover {
+  color: #facc15; /* yellow-400 */
+}
+
+.admin-text  {
+  color: #ffff;
+}
+/* Dashboard content */
+.dashboard-main {
+  max-width: 1200px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.dashboard-main h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+  color: #ffff;
+}
+
+.stat-cards div {
+  background: rgb(79, 8, 138);
+  padding: 24px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(77, 79, 235, 0.1);
+}
+
+
+.stat-card h3 {
+  font-size: 16px;
+  color: #4b5563; 
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+
+/* admin popup style  */
+
+.overflow-x-auto {
+  display: flex;
+ text-align: center;
+ flex-direction: column;
+ margin-top :'20px';
+}
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-container {
+   background: rgb(24, 4, 63);
+  padding: 2rem;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.popup-container h2 {
+  margin-bottom: 1rem;
+}
+
+.popup-container input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.popup-container button {
+  margin-top: 0.5rem;
+}
+
+.popup-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.25rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+.social_class{
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social_class button{
+  margin-top: 0;
+  background: #ffff;
+  color: black;
+}
+span {
+  color: black;
+}
+td {
+    padding: 10px 34px;
+    color: #ffff;
+}
+tr, h1, h2, h3, label, p { color: #ffff; }
+
+/* addtemplate switch button */
+.text-white {
+  color: #ffff;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196f3;
+}
+
+input:checked + .slider::before {
+  transform: translateX(24px);
+}
+button:disabled {
+  background-color: #ccc;  
+  color: #666;
+  cursor: not-allowed; 
+  opacity: 0.6;
+}
+
+button:disabled:hover {
+  background-color: #bbb; 
+}
